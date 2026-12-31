@@ -14,12 +14,12 @@
         "name": "Ink (privado)",
         "packageName": "eu.kanade.tachiyomi.extension.pt.inkprivado",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/JotaoGuigabyte/loja-1v4q3juc/main/apk/tachiyomi-pt.inkprivado-v1.4.10.apk",
+          "apkUrl": "https://raw.githubusercontent.com/JotaoGuigabyte/loja-1v4q3juc/main/apk/tachiyomi-pt.inkprivado-v1.4.11.apk",
           "iconUrl": "https://raw.githubusercontent.com/JotaoGuigabyte/loja-1v4q3juc/main/icon/eu.kanade.tachiyomi.extension.pt.inkprivado.png"
         },
         "extensionLib": "1.4",
-        "versionCode": 10,
-        "versionName": "1.4.10",
+        "versionCode": 11,
+        "versionName": "1.4.11",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
