@@ -2,6 +2,11 @@
   "name": "Ink privado",
   "badgeLabel": "INK",
   "signingKey": "1003f59dc2cd7d7aa65d936603e5d819c36918b90a78a0ed98d2e33c7926ceac",
+  "contact": {
+    "website": "https://www.ink.app.br",
+    "discord": null
+  },
+  "iconUrl": "https://raw.githubusercontent.com/JotaoGuigabyte/loja-1v4q3juc/main/icon/eu.kanade.tachiyomi.extension.pt.inkprivado.png",
   "extensionList": {
     "extensions": [
       {
@@ -12,12 +17,12 @@
           "iconUrl": "https://raw.githubusercontent.com/JotaoGuigabyte/loja-1v4q3juc/main/icon/eu.kanade.tachiyomi.extension.pt.inkprivado.png"
         },
         "extensionLib": "1.4",
-        "versionCode": "5",
+        "versionCode": 5,
         "versionName": "1.4.5",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
-            "id": "9115062807831198376",
+            "id": 9115062807831198376,
             "name": "Ink (privado)",
             "language": "pt-BR",
             "homeUrl": "https://www.ink.app.br"
